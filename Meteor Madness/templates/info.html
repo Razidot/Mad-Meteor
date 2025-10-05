@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style2.css') }}">
+    <title>Mad Meteor</title>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="{{ url_for('main') }}">Home</a></li>
+            <li><a href="{{ url_for('info') }}">About</a></li>
+        </ul>
+    </nav>
+    <div class="cont">
+        <h1>About Us</h1>
+        <p>This pretty website is made by team Bane, which gives you information about near-Earth meteors and provides their data in a table. Moreover, the impact and consequences are also mentioned. This website will let you add the data that you would have about the meteor, and then it will calculate the impact. If you have any suggestions, you could contact the team. More info is given below.</p>
+    </div>
+    <div class="contact">
+        <p>razimaraj1@gamil.com</p>
+        <li><a href="https://www.instagram.com/workpiece.wp/"><img src="{{ url_for('static', filename='instagram.png') }}" alt="My Image" width="300"></a></li>
+    </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mad Meteor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="{{ url_for('main') }}">Home</a></li>
+            <li><a href="{{ url_for('info') }}">About</a></li>
+        </ul>
+    </nav>
+    <div class="cont">
+        <table >
+            <tr>
+                <th>Keys</th>
+                <th>Values</th>
+            </tr>
+            <tr>
+                <td>Meteor Name</td>
+                <td>{{ meteor_name }}</td>
+            </tr>
+            <tr>
+                <td>Diameter (m)</td>
+                <td>{{ meteor_diameter }}</td>
+            </tr>
+            <tr>
+                <td>Volume (m)</td>
+                <td>{{ meteor_volume }}</td>
+            </tr>
+            <tr>
+                <td>Impact Probablity</td>
+                <td>{{ meteor_impactProbablity }}</td>
+            </tr>
+            <tr>
+                <td>Mass</td>
+                <td>{{meteor_mass}}</td>
+            </tr>
+            <tr>
+                <td>Impact Velocity (m/sec)</td>
+                <td>{{meteor_impactVelocity }}</td>
+            </tr>
+            <tr>
+                <td>Kinetic Energy</td>
+                <td>{{meteor_kineticEnergy}}</td>
+            </tr>
+            <tr>
+                <td>Kinetic Energy (Magatons)</td>
+                <td>{{meteor_kineticEnergyMagatons}}</td>
+            </tr>
+            <tr>
+                <td>Crater Size (m)</td>
+                <td>{{meteor_craterSize}}</td>
+            </tr>
+            <tr>
+                <td>Blast Radius (Km)</td>
+                <td>{{meteor_blastRadius}}</td>
+            </tr>
+            <tr>
+                <td>Earthquake Magnitude</td>
+                <td>{{meteor_earthquakeMagnitude}}</td>
+            </tr>
+        </table>
+    </div>
+      <button id="refresh-btn" onclick="location.reload()">Get Data</button>
+</body>
+</html>
+
+
